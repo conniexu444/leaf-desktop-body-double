@@ -1,0 +1,15 @@
+<resources>
+    <string name="leaf_garden">Leaf in the garden</string>
+    <string name="widget_description">A little garden that follows your day.</string>
+    <string name="tile_description">Leaf %1$s with %2$s</string>
+    <string-array name="activities">
+        <item>in the garden</item><item>working on a laptop</item><item>lifting weights</item>
+        <item>reading</item><item>eating noodles</item><item>having coffee</item>
+        <item>out for a walk</item><item>meditating</item><item>sleeping</item>
+        <item>cooking</item><item>painting</item>
+    </string-array>
+    <string-array name="skies">
+        <item>a clear sky</item><item>scattered clouds</item><item>a cloudy sky</item>
+        <item>mist</item><item>rain</item><item>snow</item><item>a storm</item>
+    </string-array>
+</resources>

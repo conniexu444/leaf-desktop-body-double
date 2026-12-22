@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Leaf Desk</string>
+<key>CFBundleIdentifier</key><string>local.leafdesk.companion</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>1.1</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleExecutable</key><string>LeafDesk</string>
+<key>CFBundleIconFile</key><string>Leaf.icns</string>
+<key>LSUIElement</key><true/>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>Leaf reads selected calendars to show meeting details on your USB desk pet and act out tasks like Work or Gym. Leaf never changes your events.</string>
+<key>NSLocalNetworkUsageDescription</key><string>Leaf lets your phone control the desk pet on the same Wi-Fi network.</string>
+</dict></plist>

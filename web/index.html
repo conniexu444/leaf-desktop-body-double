@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8f8ef">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Leaf</title>
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/leaf.css">
+<script defer src="/icons.js"></script>
+<script defer src="/leaf.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <h1 aria-label="Leaf"><i data-pixel="sprout"></i><i data-pixel="logo"></i></h1>
+  <button class="connection" id="device" aria-label="Connection and settings"><i data-pixel="signal"></i><span id="status">Connecting</span></button>
+</header>
+<section class="world">
+  <button id="pet" aria-label="Pet Leaf">
+    <canvas width="360" height="240" aria-hidden="true"></canvas>
+    <span id="location"><b>Local time</b><span id="time"></span></span>
+    <span id="conditions"><i></i><b></b></span>
+  </button>
+</section>
+<section class="onboarding" hidden>
+  <h2>Pair with Leaf</h2>
+  <p>Hold Leaf’s screen for two seconds. Scan the code on the same Wi-Fi as your Mac.</p>
+  <button id="scan" class="primary"><i data-pixel="scan"></i>Scan code</button>
+  <button id="manual" class="text">Use pairing link</button>
+</section>
+<nav aria-label="Play with Leaf">
+  <button data-action="1"><i data-pixel="heart"></i>Pet</button>
+  <button data-action="2"><i data-pixel="water"></i>Water</button>
+  <button data-action="3"><i data-pixel="wind"></i>Breeze</button>
+  <button data-action="4" id="nap"><i data-pixel="moon"></i><span>Nap</span></button>
+</nav>
+<section class="tasks">
+<button class="row" id="timer"><i data-pixel="timer"></i><span>Timer<small id="timerInfo">Set a countdown</small></span><i data-pixel="arrow"></i></button>
+<button class="row" id="calendar"><i data-pixel="calendar"></i><span>Calendar<small id="calendarInfo">Meeting reminders</small></span><i data-pixel="arrow"></i></button>
+</section>
+<section class="routines" aria-label="Daily routines">
+  <button id="breathe"><i data-pixel="breathe"></i><span>Breathe</span></button>
+  <button id="drink"><i data-pixel="drink"></i><span>Drink</span></button>
+  <button id="breaks" aria-label="Break reminders"><i data-pixel="bell"></i><span>Breaks</span></button>
+  <button id="garden"><i data-pixel="garden"></i><span>Garden</span><b hidden></b></button>
+</section>
+<div id="notice" role="status" hidden></div>
+</main>
+<dialog id="sheet" aria-labelledby="title">
+<div class="sheet-content">
+<div class="sheet-head"><h2 id="title"></h2><button id="close" aria-label="Close"><i data-pixel="close"></i></button></div>
+<div id="panel"></div>
+</div>
+</dialog>
+<div role="status" id="toast" hidden></div>
+</body></html>

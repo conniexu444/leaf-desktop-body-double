@@ -1,0 +1,32 @@
+# Local builds, settings and caches
+.DS_Store
+.venv/
+__pycache__/
+build/
+*.app/
+.gradle/
+.idea/
+local.properties
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.log
+
+# Personal device backups, calendars and signing material
+*.bin
+!/firmware/Leaf.ino.bin
+!/firmware/Leaf.ino.bootloader.bin
+!/firmware/Leaf.ino.partitions.bin
+!/firmware/boot_app0.bin
+Leaf-backup.*/
+*.ics
+.env
+.env.*
+keys/
+*.keystore
+*.jks
+*.key
+*.pem
+*.p12
+*.pfx
+*.mobileprovision
